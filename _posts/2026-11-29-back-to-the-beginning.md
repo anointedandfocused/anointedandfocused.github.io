@@ -1,5 +1,5 @@
 ---
-title: "Back to the Beginning - Trusting Jesus when His Words Challenge What I want"
+title: "Back to the Beginning. Trusting Jesus when His Words Challenge What I want"
 type: devotional
 date: 2026-11-29
 category: "Devotionals"
