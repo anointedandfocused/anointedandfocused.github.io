@@ -10,7 +10,7 @@ sermon_title: "A Powerful Warning"
 sermon_by: "Pastor Pete Goodman, Woodland Church"
 tags: [influence, servanthood, humility, matthew 18]
 excerpt: "Jesus warns that it would be better to be drowned than to cause one of His little ones to stumble. The question for everyone with influence: when the people under your care look at how you use it, do they see Jesus or Caesar?"
-featured: true
+featured: false
 ---
 
 ## Main Message Summary
