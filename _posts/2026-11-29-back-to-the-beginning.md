@@ -10,7 +10,7 @@ sermon_title: "Will I Trust Him?"
 sermon_by: "Pastor Lane Gordon, Woodland Church"
 tags: [marriage, divorce, singleness, children, trusting Jesus, God's design, grace, faithfulness, repentance, men's ministry, family, devotional, matthew 19]
 excerpt: "Jesus takes a hard question about divorce back to God's original design. Will you trust Him when His words challenge what you want?"
-featured: true
+featured: false
 ---
 
 ## Main Message Summary

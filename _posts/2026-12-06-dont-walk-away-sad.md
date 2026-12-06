@@ -1,13 +1,9 @@
 ---
 title: "Dont Walk Away Sad Learning To Live With Open Hands"
 type: devotional
-date: 2026-11-29
+date: 2026-12-06
 category: "Devotionals"
 scripture: "Matthew 19:16-30"
-# Add the original sermon link, then remove the # at the start of each line below:
-# sermon_url: "https://www.youtube.com/watch?v=jp_SPzNTIeE"
-# sermon_title: "Will I Trust Him?"
-# sermon_by: "Pastor Lane Gordon, Woodland Church"
 image: /assets/images/posts/dont-walk-away-sad.jpg
 tags: [Christian Devotional, Matthew 19, Faith Over Wealth, Open Hands, Generosity, Kingdom Living, Trusting God, Biblical Wisdom, Living for Jesus]
 excerpt: "What if the things you're holding onto are keeping you from experiencing what God has for you? Matthew 19 reminds us that true fulfillment isn't found in money, possessions, or success, but in Jesus. Learn to live with open hands, generous hearts, and a life centered on Him."
