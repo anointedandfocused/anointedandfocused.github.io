@@ -100,7 +100,7 @@ These are the kinds of questions that reveal what's happening in our hearts.
 God doesn't want us living as prisoners to the very things He has allowed us to enjoy.
 He wants us to have open hands.
 
-The Kingdom of God Doesn't Work Like the World
+# The Kingdom of God Doesn't Work Like the World
 
 After watching this interaction, the disciples are understandably confused.
 Peter speaks up:
@@ -138,7 +138,8 @@ Not greatness through hoarding, but through giving.
 Not greatness through being served, but through serving.
 
 And the beautiful thing is that we don't lose when we live this way. We discover a kind of fulfillment the world cannot offer.
-You Don't Have to Do It in Your Own Strength
+
+# You Don't Have to Do It in Your Own Strength
 
 Now, here's where the story gets even more encouraging.
 
