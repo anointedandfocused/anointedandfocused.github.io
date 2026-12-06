@@ -166,7 +166,7 @@ That doesn't mean following Jesus guarantees financial wealth or a trouble-free 
 We gain a relationship with Him, a family of believers, a life with purpose, and the promise of eternity.
 That's a return the world simply cannot compete with.
 
-So, What Will You Do With What God Has Given You?
+# So, What Will You Do With What God Has Given You?
 
 I want to leave you with this thought.
 
