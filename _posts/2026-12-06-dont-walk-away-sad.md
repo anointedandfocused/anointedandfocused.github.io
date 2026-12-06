@@ -20,7 +20,7 @@ Jesus isn't saying that having money is wrong or that everyone must give away ev
 
 The invitation is to live differently. To stop chasing what the world calls success and start embracing what God calls greatness. It's about living with open hands, generous hearts, and a willingness to serve others.
 
-Because sometimes the very thing we're holding onto is the thing keeping us from experiencing the fullness of what God has for us.satisfaction.
+Because sometimes the very thing we're holding onto is the thing keeping us from experiencing the fullness of what God has for us.
 
 ## The Devotional
 
@@ -48,7 +48,7 @@ What happens when the money is there, the title is secured, and people recognize
 The truth is, we can spend our entire lives building something that looks impressive on the outside while neglecting what's happening on the inside.
 
 Jesus knows that true fulfillment cannot be found in what we accumulate. It is found in our relationship with Him.
-Jesus Wasn't Trying to Take Something From Him
+Jesus wasn't trying to take something from him
 Jesus responds to the man with some words that probably weren't what he expected:
 
 "<span class="jesus">If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow me.</span>" (Matthew 19:21).
